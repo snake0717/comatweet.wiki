@@ -1,1 +1,1 @@
-Welcome to the comatweet wiki!
+![](5be7b3d7850ca35a02353f05d597c91c.gif)
